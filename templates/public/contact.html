@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block title %}Contact LPU Manila | CampusFix{% endblock %}
+{% block content %}
+<section class="page-hero lpu-page-hero contact-hero">
+  <div class="container">
+    <span class="eyebrow gold">GET IN TOUCH</span>
+    <h1>Contact LPU Manila</h1>
+    <p>Connect with the right university office or send a message through the CampusFix contact page.</p>
+  </div>
+</section>
+
+<section class="section contact-page-section">
+  <div class="container">
+
+    <div class="section-head contact-directory-head reveal">
+      <div>
+        <span class="eyebrow gold">OFFICIAL CONTACTS</span>
+        <h2>Reach the right office.</h2>
+      </div>
+      <p>For official university matters, use the appropriate LPU office listed below.</p>
+    </div>
+
+    <div class="contact-directory-grid">
+      <article class="contact-office-card reveal" data-tilt>
+        <span class="contact-office-number">01</span>
+        <div class="contact-office-icon">☎</div>
+        <div>
+          <h3>Main Trunkline</h3>
+          <p>(632) 8527-8253 to 56</p>
+        </div>
+      </article>
+
+      <article class="contact-office-card reveal delay-1" data-tilt>
+        <span class="contact-office-number">02</span>
+        <div class="contact-office-icon">⌂</div>
+        <div>
+          <h3>Admissions</h3>
+          <p>University Registrar – Admission Section, local 104</p>
+        </div>
+      </article>
+
+      <article class="contact-office-card reveal delay-2" data-tilt>
+        <span class="contact-office-number">03</span>
+        <div class="contact-office-icon">▣</div>
+        <div>
+          <h3>ICT Department</h3>
+          <p>For technology and portal concerns, contact the ICT Department through the official LPU channels.</p>
+        </div>
+      </article>
+
+      <article class="contact-office-card reveal delay-3" data-tilt>
+        <span class="contact-office-number">04</span>
+        <div class="contact-office-icon">⚙</div>
+        <div>
+          <h3>Physical Plant &amp; Facilities Management</h3>
+          <p>For campus maintenance operations, the official contact directory lists local 156–170.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="contact-touch-grid contact-touch-grid-v25">
+      <div class="contact-touch-panel reveal" data-tilt>
+        <div class="contact-panel-title">GET IN TOUCH WITH US NOW!</div>
+        <div class="contact-facts">
+          <div class="contact-fact">
+            <span class="contact-icon">☎</span>
+            <div><b>Phone Number</b><p>(632) 8527-8253 to 56</p></div>
+          </div>
+          <div class="contact-fact">
+            <span class="contact-icon">✉</span>
+            <div><b>Email</b><p>Use the official LPU Manila contact channels for department email addresses.</p></div>
+          </div>
+          <div class="contact-fact">
+            <span class="contact-icon">⌖</span>
+            <div><b>Location</b><p>Muralla cor. Real Sts., Intramuros, Manila 1002</p></div>
+          </div>
+          <div class="contact-fact">
+            <span class="contact-icon">◷</span>
+            <div><b>Office Hours</b><p>Schedules vary by office. Please confirm through the official LPU directory.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-panel reveal delay-1">
+        <div class="contact-panel-title">CONTACT US</div>
+        <div class="contact-form-intro">
+          <span>Have a question?</span>
+          <p>Send a message and we'll record it through the CampusFix contact page.</p>
+        </div>
+        <form method="post" action="{{ url_for('contact') }}" class="contact-form">
+          <div class="contact-form-row">
+            <label><span class="contact-field-label">First Name <b>*</b></span><input name="name" required placeholder="Your first name"></label>
+            <label><span class="contact-field-label">Last Name</span><input name="last_name" placeholder="Your last name"></label>
+          </div>
+          <div class="contact-form-row">
+            <label><span class="contact-field-label">Mobile No.</span><input name="mobile" placeholder="Your mobile number"></label>
+            <label><span class="contact-field-label">Email ID <b>*</b></span><input type="email" name="email" required placeholder="you@example.com"></label>
+          </div>
+          <label><span class="contact-field-label">Message <b>*</b></span><textarea name="message" required rows="5" placeholder="How can we help?"></textarea></label>
+          <div class="contact-form-footer">
+            <small>For official university matters, please use the LPU directory above.</small>
+            <button class="btn btn-red contact-submit-btn" type="submit">Submit <span>↗</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endblock %}
